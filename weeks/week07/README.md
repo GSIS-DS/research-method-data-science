@@ -2,8 +2,8 @@
 
 ## Sessions
 
-- **Tuesday:** Quantitative research design and validity
-- **Thursday studio:** Individual design clinic and review
+- **Tuesday, October 13:** Quantitative research design and validity
+- **Thursday, October 15:** Individual design clinic and review
 
 ## Learning objectives
 
@@ -12,11 +12,19 @@ bounded example, evaluate a limitation, and connect the result to their individu
 
 ## Preparation and readings
 
-Review the linked concept note and bring your current project materials. Required readings will be announced through Cyber Campus; record each source in your search log.
+Review the linked concept note and bring your current project materials. Further readings and deadlines are announced through Cyber Campus; record each source you use in your search log.
+
+- [Pew Research Center: writing survey questions](https://www.pewresearch.org/writing-survey-questions/)
+- [AAPOR: best practices for survey research](https://aapor.org/standards-and-ethics/best-practices/)
+- [World Bank Indicators API documentation](https://datahelpdesk.worldbank.org/knowledgebase/articles/889392)
 
 ## Materials
 
 - [Concept note](concept-note.md)
+- [Week 7 slides (PDF)](slides/W7_RMDS.pdf): From concepts to variables, surveys and sampling, data collection (downloads, APIs, scraping), missingness, validity, and the design clinic.
+
+**Supplementary materials**
+
 - [Data provenance and validation lab](../../notebooks/labs/data_provenance_validation.ipynb)
 - [Research-proposal template](../../templates/research_proposal.md)
 - [Relevant templates](../../templates/README.md)

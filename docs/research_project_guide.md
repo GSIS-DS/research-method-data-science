@@ -24,7 +24,10 @@ instructor approval.
 
 Each claim must be traceable to evidence; each transformation and analytical decision must be
 documented. See the [project repository template](../templates/final_project_repository/README.md)
-and [reproducibility guide](reproducibility_guide.md).
+and [reproducibility guide](reproducibility_guide.md). The
+[Week 10 final project guidance slides](../weeks/week10/slides/W10_RMDS_Final_Project_Guidance.pdf)
+walk through each section and how Weeks 11–16 build the draft. The
+[Week 14 slides](../weeks/week14/slides/W14_RMDS.pdf) cover writing the complete paper.
 
 ## Privacy boundary
 

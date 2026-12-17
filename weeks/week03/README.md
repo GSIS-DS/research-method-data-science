@@ -2,8 +2,8 @@
 
 ## Sessions
 
-- **Tuesday:** Finding and evaluating literature
-- **Thursday studio:** Documented literature-search lab
+- **Tuesday, September 15:** Finding and evaluating literature
+- **Thursday, September 17:** Documented literature-search lab
 
 ## Learning objectives
 
@@ -12,11 +12,19 @@ bounded example, evaluate a limitation, and connect the result to their individu
 
 ## Preparation and readings
 
-Review the linked concept note and bring your current project materials. Required readings will be announced through Cyber Campus; record each source in your search log.
+Review the linked concept note and bring your current project materials. Further readings and deadlines are announced through Cyber Campus; record each source you use in your search log.
+
+Complete the Week 2 readings (Randolph, 2009; Obenzinger, 2005) before Tuesday.
+
+Tools introduced in class: [Zotero](https://www.zotero.org/), [Semantic Scholar](https://www.semanticscholar.org/), [Connected Papers](https://www.connectedpapers.com/), [ResearchRabbit](https://www.researchrabbit.ai/), and [VOSviewer](https://www.vosviewer.com/). Verify every AI-suggested source against the original publication.
 
 ## Materials
 
 - [Concept note](concept-note.md)
+- [Week 3 slides (PDF)](slides/W3_RMDS.pdf): Finding, evaluating, and synthesizing literature; Zotero; AI-assisted search with verification; evidence-matrix studio.
+
+**Supplementary materials**
+
 - [Search-log template](../../templates/search_log.md)
 - [Literature evidence matrix](../../templates/literature_evidence_matrix.xlsx)
 - [Relevant templates](../../templates/README.md)

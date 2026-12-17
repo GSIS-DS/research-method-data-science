@@ -16,8 +16,8 @@ Prior programming experience is helpful but not required.
 ## Course navigation
 
 - [Start Here](START_HERE.md) · [Syllabus](SYLLABUS.md) · [Schedule](COURSE_SCHEDULE.md)
-- [Weekly materials](weeks/README.md) · [Assignments](assignments/README.md)
-- [Final project guide](docs/research_project_guide.md)
+- [Weekly materials: slides and lab notebooks](weeks/README.md) · [Assignments](assignments/README.md)
+- [Final project guide](docs/research_project_guide.md) · [Final project guidance slides](weeks/week10/slides/W10_RMDS_Final_Project_Guidance.pdf)
 - [GitHub setup](docs/github_beginner_guide.md) · [Colab setup](docs/colab_beginner_guide.md)
 - [Troubleshooting](docs/troubleshooting.md) · [AI-use policy](docs/ai_use_and_verification.md)
 
@@ -77,9 +77,11 @@ integrate, present, defend, revise, and submit the complete individual study.
 Cyber Campus remains the official location for announcements, deadlines, grades, and required
 submissions. This repository provides learning materials; do not submit here unless explicitly told.
 
-**Repository status:** beginner onboarding, guides, templates, sample data, and 18 notebooks are
-available. Weekly pages accurately map the syllabus but remain concise teaching outlines; readings,
-slides, deadlines, and final rubrics require instructor release. **Last updated:** 2026-08-31.
+**Repository status:** beginner onboarding, guides, templates, sample data, and 18 practice notebooks are
+available. Lecture slides are posted for every teaching week (Weeks 1–7 and 9–15; Week 8 was the midterm),
+along with the final project guidance and the five Thursday lab notebooks for Weeks 9–13. Readings referenced
+in the slides are listed on each week page. Deadlines and final rubrics remain on Cyber Campus.
+**Last updated:** 2026-12-17.
 
 ## License and attribution
 

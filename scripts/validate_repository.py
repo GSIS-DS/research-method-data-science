@@ -37,8 +37,11 @@ for p in root.rglob("*.ipynb"):
         nb=json.loads(p.read_text(encoding="utf-8"))
         if nb.get("nbformat") != 4: errors.append(f"notebook format: {p.relative_to(root)}")
         joined=" ".join("".join(c.get("source",[])) if isinstance(c.get("source"),list) else c.get("source","") for c in nb["cells"])
-        for required in ("Learning objectives","Estimated time","Reproducibility test","Attribution"):
-            if required not in joined: errors.append(f"{p.relative_to(root)} missing {required}")
+        # Weekly in-class lab notebooks (weeks/weekNN/notebooks/) follow the lecture format, not the
+        # standardized practice-notebook template, so only format, Colab link, and syntax are checked.
+        if p.relative_to(root).parts[0] != "weeks":
+            for required in ("Learning objectives","Estimated time","Reproducibility test","Attribution"):
+                if required not in joined: errors.append(f"{p.relative_to(root)} missing {required}")
         expected="https://colab.research.google.com/github/GSIS-DS/research-method-data-science/blob/main/"+p.relative_to(root).as_posix()
         if expected not in joined: errors.append(f"{p.relative_to(root)} has incorrect Colab link")
         for cell in nb["cells"]:
@@ -54,6 +57,11 @@ for p in course_notebooks:
     relative=p.relative_to(root/"notebooks").as_posix()
     if relative not in notebook_index:
         errors.append(f"notebook missing from index: {relative}")
+weekly_notebooks=list((root/"weeks").rglob("*.ipynb"))
+for p in weekly_notebooks:
+    relative=p.relative_to(root/"weeks").as_posix()
+    if relative not in (root/"weeks/README.md").read_text(encoding="utf-8"):
+        errors.append(f"weekly notebook missing from weeks/README.md: {relative}")
 for p in root.rglob("*"):
     if p.is_file() and p.stat().st_size == 0: errors.append(f"empty file: {p.relative_to(root)}")
 if errors:

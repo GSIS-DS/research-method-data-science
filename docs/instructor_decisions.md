@@ -10,6 +10,9 @@
 3. **Public release complete:** the repository is public at
    `https://github.com/GSIS-DS/research-method-data-science` on branch `main`, so students can open
    the materials and Colab links without private-repository authorization.
+4. **Semester dates:** classes ran from September 1 to December 17, 2026; the Week 4 Thursday was a
+   holiday and final presentations took place on December 17.
+5. **Slides and lab notebooks:** published for every teaching week; copyrighted readings stay on Cyber Campus.
 
 ## Still requires instructor action
 
@@ -17,5 +20,5 @@
 2. **Solutions:** no assessment solutions are published; instructor-controlled materials remain private.
 3. **Student repositories and access:** do not create student repositories or send invitations
    without instructor confirmation.
-4. **Exact dates and submission procedures:** Cyber Campus instructions and the official academic
-   calendar must be confirmed before adding dates.
+4. **Submission procedures:** Cyber Campus instructions remain the official source for deadlines and
+   submission channels.

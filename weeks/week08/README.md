@@ -2,8 +2,8 @@
 
 ## Sessions
 
-- **Tuesday:** Midterm practical assessment
-- **Thursday studio:** Official assessment arrangement
+- **Tuesday, October 20:** Midterm practical assessment
+- **Thursday, October 22:** Official assessment arrangement
 
 ## Learning objectives
 

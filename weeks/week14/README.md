@@ -2,8 +2,8 @@
 
 ## Sessions
 
-- **Tuesday:** Writing the complete research paper
-- **Thursday studio:** Full-draft and reproducibility workshop
+- **Tuesday, December 1:** Writing the complete research paper
+- **Thursday, December 3:** Full-draft and reproducibility workshop
 
 ## Learning objectives
 
@@ -17,6 +17,10 @@ Review the linked concept note and bring your current project materials. Require
 ## Materials
 
 - [Concept note](concept-note.md)
+- [Week 14 slides (PDF)](slides/W14_RMDS.pdf): Writing the complete research paper; Thursday full-draft, peer-review, and reproducibility workshop.
+
+**Supplementary materials**
+
 - [Final-project guide](../../docs/research_project_guide.md)
 - [Reproducibility checklist](../../templates/reproducibility_checklist.md)
 - [Peer-review form](../../templates/peer_review_form.md)

@@ -8,12 +8,13 @@ datasets; 18 standardized Colab notebooks; miniature project; issue form; and au
 All 18 notebooks execute from a clean in-memory namespace with repository sample files substituted
 for their public raw-data URLs.
 
-## Concise outlines requiring semester release work
+## Semester releases (updated 2026-12-17)
 
-The 16 weekly pages and concept notes correctly reflect the syllabus sequence and project milestones,
-but they are concise outlines rather than complete lecture packages. Required readings, slides,
-specific lab releases, deadlines, and final grading rubrics must be added or approved during course
-delivery. The repository does not label those materials as finished.
+Lecture slides (PDF) are published for Weeks 1–7 and 9–15 under `weeks/weekNN/slides/`, together with
+the Week 10 final project guidance. The Thursday lab notebooks for Weeks 9–13 are published under
+`weeks/weekNN/notebooks/`; each embeds its data and opens in Colab. Week pages list session dates and
+the readings and references cited in the slides. Copyrighted readings are distributed through Cyber
+Campus rather than this repository. Deadlines and final grading rubrics remain on Cyber Campus.
 
 ## Instructor checkpoints
 

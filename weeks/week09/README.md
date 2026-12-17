@@ -2,8 +2,8 @@
 
 ## Sessions
 
-- **Tuesday:** Finding and documenting quantitative data
-- **Thursday studio:** Data-source lab
+- **Tuesday, October 27:** Finding and documenting quantitative data
+- **Thursday, October 29:** Data-source lab
 
 ## Learning objectives
 
@@ -12,11 +12,20 @@ bounded example, evaluate a limitation, and connect the result to their individu
 
 ## Preparation and readings
 
-Review the linked concept note and bring your current project materials. Required readings will be announced through Cyber Campus; record each source in your search log.
+Review the linked concept note and bring your current project materials. Further readings and deadlines are announced through Cyber Campus; record each source you use in your search log.
+
+- [World Bank Indicators API](https://datahelpdesk.worldbank.org/knowledgebase/articles/889392-about-the-indicators-api) and [API call structures](https://datahelpdesk.worldbank.org/knowledgebase/articles/898581-api-basic-call-structures)
+- [World Bank dataset terms](https://www.worldbank.org/ext/en/legal/terms-conditions/datasets)
+- [pandas `read_csv` documentation](https://pandas.pydata.org/docs/reference/api/pandas.read_csv.html)
 
 ## Materials
 
 - [Concept note](concept-note.md)
+- [Week 9 slides (PDF)](slides/W9_RMDS.pdf): Finding a fitting source, provenance and metadata, licensing and API access, validation, and source decisions.
+- [Week 9 data-source lab](notebooks/W9_RMDS_Data_Source_Lab.ipynb) [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/GSIS-DS/research-method-data-science/blob/main/weeks/week09/notebooks/W9_RMDS_Data_Source_Lab.ipynb): Import, inspect, document, and validate a fictional district dataset; optional World Bank API section.
+
+**Supplementary materials**
+
 - [Importing and inspecting data](../../notebooks/demonstrations/import_inspect.ipynb)
 - [Data provenance and validation lab](../../notebooks/labs/data_provenance_validation.ipynb)
 - [Data-source log](../../templates/data_source_log.md)

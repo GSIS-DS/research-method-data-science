@@ -2,8 +2,8 @@
 
 ## Sessions
 
-- **Tuesday:** Research types and course orientation
-- **Thursday studio:** Colab, GitHub, notebooks, organization, reproducibility
+- **Tuesday, September 1:** Research types and course orientation
+- **Thursday, September 3:** Colab, GitHub, notebooks, organization, reproducibility
 
 ## Learning objectives
 
@@ -17,7 +17,10 @@ Review the linked concept note and bring your current project materials. Require
 ## Materials
 
 - [Concept note](concept-note.md)
-- [Week 1 slides (PDF)](slides/W1_RMDS.pdf)
+- [Week 1 slides (PDF)](slides/W1_RMDS.pdf): Course overview and how we know: research types, approaches, and purposes.
+
+**Supplementary materials**
+
 - [Python and Colab readiness](../../notebooks/preparation/python_colab_readiness.ipynb)
 - [Relevant templates](../../templates/README.md)
 

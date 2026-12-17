@@ -2,8 +2,8 @@
 
 ## Sessions
 
-- **Tuesday:** Introduction to qualitative research
-- **Thursday studio:** Design, sampling, protocols, ethics
+- **Tuesday, September 29:** Introduction to qualitative research
+- **Thursday, October 1:** Design, sampling, protocols, ethics
 
 ## Learning objectives
 
@@ -12,11 +12,17 @@ bounded example, evaluate a limitation, and connect the result to their individu
 
 ## Preparation and readings
 
-Review the linked concept note and bring your current project materials. Required readings will be announced through Cyber Campus; record each source in your search log.
+Review the linked concept note and bring your current project materials. Further readings and deadlines are announced through Cyber Campus; record each source you use in your search log.
+
+The slides reference published qualitative studies and textbook figures. Readings that are under copyright are shared through Cyber Campus, not this repository.
 
 ## Materials
 
 - [Concept note](concept-note.md)
+- [Week 5 slides (PDF)](slides/W5_RMDS.pdf): Qualitative questions, five approaches to qualitative inquiry, sampling, protocols, access, ethics, and interview practice.
+
+**Supplementary materials**
+
 - [Qualitative-methods guide](../../docs/qualitative_methods_guide.md)
 - [Qualitative protocol](../../templates/qualitative_protocol.md)
 - [Relevant templates](../../templates/README.md)

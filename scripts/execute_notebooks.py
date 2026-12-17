@@ -14,7 +14,8 @@ URLS = {
 }
 
 failures = []
-for path in sorted(ROOT.rglob("*.ipynb")):
+# Weekly in-class lab notebooks (weeks/) install packages and write output bundles; run them in Colab.
+for path in sorted(p for p in ROOT.rglob("*.ipynb") if p.relative_to(ROOT).parts[0] != "weeks"):
     namespace = {"__name__": "__main__"}
     notebook = json.loads(path.read_text(encoding="utf-8"))
     try:

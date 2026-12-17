@@ -2,8 +2,8 @@
 
 ## Sessions
 
-- **Tuesday:** Presentations and Q&A, Group 3
-- **Thursday studio:** Revision workshop and final submission
+- **Tuesday, December 15:** See the Cyber Campus announcement
+- **Thursday, December 17:** Final project presentations, 13:30–14:45: 5 minutes per student plus 2 minutes of Q&A
 
 ## Learning objectives
 
@@ -12,7 +12,9 @@ bounded example, evaluate a limitation, and connect the result to their individu
 
 ## Preparation and readings
 
-Review the linked concept note and bring your current project materials. Required readings will be announced through Cyber Campus; record each source in your search log.
+Review the linked concept note and bring your current project materials. Further readings and deadlines are announced through Cyber Campus; record each source you use in your search log.
+
+Presentation order and submission instructions follow the Cyber Campus announcement. See the [Week 10 final project guidance](../week10/slides/W10_RMDS_Final_Project_Guidance.pdf) and the [Week 15 slides](../week15/slides/W15_RMDS.pdf) for the final checklist.
 
 ## Materials
 
