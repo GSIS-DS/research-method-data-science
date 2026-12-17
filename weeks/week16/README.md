@@ -2,7 +2,7 @@
 
 ## Sessions
 
-- **Tuesday, December 15:** See the Cyber Campus announcement
+- **Tuesday, December 15:** No class
 - **Thursday, December 17:** Final project presentations, 13:30–14:45: 5 minutes per student plus 2 minutes of Q&A
 
 ## Learning objectives

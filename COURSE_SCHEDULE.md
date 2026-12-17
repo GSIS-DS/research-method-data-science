@@ -20,6 +20,6 @@ Cyber Campus remains the official source for deadlines and any schedule changes.
 | 13 | Nov 24 / Nov 26 | Causal reasoning, prediction, and text as data | Method choice and AI verification | Robustness and verification |
 | 14 | Dec 1 / Dec 3 | Writing the complete research paper | Full-draft and reproducibility workshop | Complete draft |
 | 15 | Dec 8 / Dec 10 | Research feedback workshop | Presentation workshop and rehearsal | Complete-study presentation |
-| 16 | Dec 15 / Dec 17 | See Cyber Campus announcement | Final project presentations (5 min + 2 min Q&A) | Final project |
+| 16 | Dec 15 / Dec 17 | No class | Final project presentations (5 min + 2 min Q&A) | Final project |
 
 Slides and lab notebooks for each week are linked from [Weekly materials](weeks/README.md).
